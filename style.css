@@ -1,61 +1,32 @@
-:root {
-  --oranye-tua: #EA5408;
-  --oranye: #F38120;
-  --kuning: #FFCA02;
-  --hijau: #00A54F;
-  --teal: #046D69;
-  --krem: #FCEFCF;
-}
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   font-family: "Poppins", sans-serif;
-  background: var(--krem);
-  color: var(--teal);
+  background: #FCEFCF;
 }
 
 header {
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
   padding: 16px 32px;
-  border-bottom: 6px solid var(--oranye);
 }
 
-header h1 {
-  color: var(--oranye-tua);
-  font-size: 32px;
+h1 {
+  color: #EA5408;
 }
 
 nav ul {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  gap: 24px;
   list-style: none;
 }
 
 nav a {
-  display: block;
-  padding: 10px 16px;
-  border-radius: 8px;
-  color: var(--teal);
-  font-weight: bold;
+  color: #046D69;
   text-decoration: none;
-}
-
-nav a:hover,
-nav a:focus-visible {
-  background: var(--teal);
-  color: var(--krem);
 }
