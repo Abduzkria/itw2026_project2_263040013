@@ -6,7 +6,7 @@
 
 body {
   font-family: "Poppins", sans-serif;
-  background: #FCEFCF;
+  background: #fcefcf;
 }
 
 header {
@@ -17,7 +17,7 @@ header {
 }
 
 h1 {
-  color: #EA5408;
+  color: #ea5408;
 }
 
 nav ul {
@@ -27,6 +27,33 @@ nav ul {
 }
 
 nav a {
-  color: #046D69;
+  color: #046d69;
   text-decoration: none;
+}
+#home {
+  padding: 120px 32px;
+  background: #046d69;
+  color: #fcefcf;
+  text-align: center;
+}
+
+#home h2 {
+  font-size: 48px;
+}
+
+#home p {
+  margin: 16px 0 32px;
+}
+
+.tombol {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background: #ffca02;
+  color: #022927;
+  text-decoration: none;
+}
+
+.tombol:hover {
+  background: #fcefcf;
 }
